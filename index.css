@@ -1,0 +1,77 @@
+/* ==========================
+   ESTILO BASE DO SITE
+========================== */
+body {
+    background-color: #fcbcec;
+    color: #ee6aff;
+    font-family: 'Monsieur La Doulaise', sans-serif;
+    text-align: center;
+    font-size: large;
+    transition: background-color 0.5s, color 0.5s; /* transição suave para neon */
+}
+
+/* ==========================
+   FONTES CUSTOMIZADAS
+========================== */
+@font-face {
+    font-family: 'Monsieur La Doulaise';
+    src: url(MonsieurLaDoulaise-Regular.ttf);
+}
+
+/* ==========================
+   IMAGENS
+========================== */
+img {
+    border-radius: 20px;
+    border: 5px solid #ff00b3;
+    box-shadow: 0 0 20px #ff2870;
+    width: 500px;
+    height: auto;
+    transition: 0.5s; /* transição suave de transform e filtros */
+}
+
+/* Efeito hover nas imagens */
+img:hover {
+    transform: scale(1.1);
+    filter: grayscale(50%);
+    cursor: pointer;
+    box-shadow: 0 0 30px #5a5dff, 0 0 60px #41b3ff; /* brilho extra neon */
+    border-color: #df62ce;
+}
+
+/* ==========================
+   CLASSE FOTO POST
+========================== */
+.foto-post {
+    /* Combina todos os filtros em uma única linha */
+    filter: sepia(0.8) blur(5px) hue-rotate(90deg) drop-shadow(10px 10px 30px rgb(255, 20, 110));
+}
+
+/* ==========================
+   MODO NEON
+========================== */
+.neon {
+    background-color: #d400ff;
+    color: black;
+    transition: background-color 0.5s, color 0.5s;
+}
+
+/* ==========================
+   BOTÃO NEON (opcional)
+========================== */
+button {
+    background-color: transparent;
+    color: #fcbcec;
+    border: 2px solid #af25ff;
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-size: medium;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+button:hover {
+    background-color: #3f84ec;
+    color: black;
+    box-shadow: 0 0 20px #c626e6, 0 0 40px #ff69a2;
+}
